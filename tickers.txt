@@ -1,0 +1,9 @@
+# one Yahoo Finance ticker per line (Canada ends in .TO)
+PFE
+VZ
+INTU
+OXY
+CHRD
+DK
+CVE.TO
+CTC-A.TO
